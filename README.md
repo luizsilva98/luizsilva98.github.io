@@ -18,7 +18,6 @@ Site pessoal de portfólio (Cientista de Dados · BI), feito em HTML, CSS e Java
 
 ## Pendências
 
-- [ ] Atualizar o currículo. O botão "Baixar currículo" está oculto no topo do `index.html`: salve o PDF novo como `curriculo.pdf` nesta pasta e remova o comentário do botão.
 - [ ] Atualizar o certificado do CCAA (Inglês). Hoje a imagem é uma foto antiga.
 - [ ] Criar um projeto novo e reativar a seção **Projeto**. Ela está oculta com `hidden` no `index.html`.
 
